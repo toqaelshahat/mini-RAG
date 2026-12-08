@@ -1,0 +1,4 @@
+﻿HF_Model/.venv/
+__pycache__/
+.env
+*.sqlite3
